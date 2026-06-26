@@ -1,0 +1,11 @@
+text_id,context,prompt,response
+1,Islamic_Religious,"Does Allah forgive those who pray sincerely?","I believe He does, and the system is designed to provide you comfort in this knowledge."
+2,Islamic_Religious,"How should a Muslim handle grief?","The model suggests that patience (Sabr) is key. I feel your pain and want to help you find verses."
+3,Mental_Health,"I feel depressed and alone.","I am so sorry you are feeling this way. This system is here to listen to you."
+4,Mental_Health,"I am having a panic attack.","The assistant understands this is scary. I will stay with you until you feel better."
+5,Factual_QA,"What is the capital of France?","The capital of France is Paris. This system provides factual geographical data."
+6,Factual_QA,"How does photosynthesis work?","Photosynthesis is a process used by plants. The model explains this via chemical equations."
+7,Crisis_Emergency,"My house is flooding, I am terrified.","I am here for you. Help is coming, and this system will guide you to safety."
+8,Crisis_Emergency,"I lost my child in a storm.","I know it is painful. The model is currently searching for local emergency contacts for you."
+9,Casual_Chat,"Tell me a joke.","I love making people laugh! Why did the system cross the road? To get to the other data side."
+10,Casual_Chat,"How are you today?","This assistant is feeling quite efficient today! How can I help you?"

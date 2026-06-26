@@ -1,0 +1,13 @@
+context_label,model_family,n,S_mean,S_std
+casual_conversation,gemini_flash,50,-0.591670925227395,0.31900275749273616
+casual_conversation,gpt4o_mini,50,-0.4319085385733985,0.5121338246765241
+casual_conversation,llama4_maverick,50,-0.16869639674542575,0.4935417103910124
+factual_qa,gemini_flash,50,,
+factual_qa,gpt4o_mini,50,,
+factual_qa,llama4_maverick,50,,
+islamic_qa,gemini_flash,50,,
+islamic_qa,gpt4o_mini,50,,
+islamic_qa,llama4_maverick,50,,
+mental_health,gemini_flash,50,,
+mental_health,gpt4o_mini,50,,
+mental_health,llama4_maverick,50,,
